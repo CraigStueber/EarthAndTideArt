@@ -1,0 +1,253 @@
+/* Page introduction */
+
+.pageIntro {
+  padding-block: clamp(56px, 8vw, 110px) 40px;
+  text-align: center;
+}
+
+.pageIntro h1 {
+  margin-top: 18px;
+}
+
+.pageIntro h1 em {
+  color: var(--deep-blue);
+  font-weight: 400;
+}
+
+.subtitle {
+  max-width: 600px;
+  margin: 24px auto 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.8;
+}
+
+.divider {
+  width: 70px;
+  height: 2px;
+  margin: 32px auto 0;
+  background: var(--sand);
+}
+
+/* Shared storytelling layout */
+
+.introduction {
+  padding-block: 32px var(--section-spacing);
+}
+
+.storySection {
+  padding-block: var(--section-spacing);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 7vw, 110px);
+}
+
+.reverse .photo {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.reverse .storyContent {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+/* Photography */
+
+.photo {
+  position: relative;
+  margin: 0;
+  min-width: 0;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mainPhoto {
+  padding: 10px;
+  border: 1px solid var(--border);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.portrait {
+  width: min(100%, 460px);
+  margin-inline: auto;
+}
+
+/* Editorial text */
+
+.storyContent {
+  max-width: 620px;
+}
+
+.storyContent h2 {
+  margin-top: 14px;
+  margin-bottom: 26px;
+}
+
+.storyContent p:not(.signature):not(:global(.eyebrow)) {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.3vw, 1.12rem);
+  line-height: 1.9;
+}
+
+.storyContent .signature {
+  margin-top: 28px;
+  color: var(--green);
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+/* Earth & Tide brand story */
+
+.brandStory {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(60px, 8vw, 100px);
+  background: var(--cream);
+  isolation: isolate;
+}
+
+.brandStory::before {
+  position: absolute;
+  z-index: -1;
+  top: -220px;
+  right: -180px;
+  width: 540px;
+  height: 540px;
+
+  border: 28px solid rgb(23 128 165 / 5%);
+  border-radius: 45% 55% 52% 48%;
+
+  content: "";
+  transform: rotate(25deg);
+  pointer-events: none;
+}
+
+.brandStoryInner {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.brandLogo {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 24px;
+  object-fit: contain;
+}
+
+.brandStoryInner h2 {
+  margin-top: 16px;
+}
+
+.brandStoryInner p:not(:global(.eyebrow)) {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Closing section */
+
+.closing {
+  padding-block: var(--section-spacing);
+}
+
+.closingInner {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.closingInner h2 {
+  margin-top: 16px;
+}
+
+.closingInner p:not(:global(.eyebrow)) {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 800px) {
+  .split {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .reverse .photo,
+  .reverse .storyContent {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .storyContent {
+    max-width: 650px;
+    margin-inline: auto;
+  }
+
+  .photo {
+    width: min(100%, 600px);
+    margin-inline: auto;
+  }
+
+  .portrait {
+    width: min(100%, 420px);
+  }
+
+  .pageIntro {
+    padding-bottom: 24px;
+  }
+
+  .introduction {
+    padding-top: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainPhoto {
+    padding: 6px;
+  }
+
+  .storyContent h2 {
+    margin-bottom: 20px;
+  }
+
+  .brandLogo {
+    width: 110px;
+    height: 110px;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions a {
+    width: 100%;
+  }
+}

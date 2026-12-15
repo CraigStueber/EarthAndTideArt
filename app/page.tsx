@@ -1,48 +1,88 @@
-import Image from "next/image";
-
-const OLD_SITE_URL = "https://bluedoorartgallery.com/";
+import Link from "next/link";
+import ArtworkGallery from "@/components/artwork/ArtworkGallery";
+import { getPaintingImageUrl } from "@/lib/storage";
+import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <main className="comingSoon">
-      <div className="wave waveOne" aria-hidden="true" />
-      <div className="wave waveTwo" aria-hidden="true" />
+    <>
+      <section className={styles.hero}>
+        <div className={`container ${styles.heroInner}`}>
+          <div className={styles.heroContent}>
+            <p className="eyebrow">Inspired by the natural world</p>
 
-      <section className="card" aria-labelledby="coming-soon-heading">
-        <Image
-          className="logo"
-          src="/earth-and-tide-logo.jpg"
-          alt="Earth & Tide Art"
-          width={1408}
-          height={768}
-          priority
-          sizes="(max-width: 720px) 92vw, 720px"
-        />
+            <h1>
+              Where nature meets
+              <em> imagination.</em>
+            </h1>
 
-        <div className="content">
-          <p className="eyebrow">A new chapter is on the way</p>
-          <h1 id="coming-soon-heading">We&apos;re undergoing a rebrand.</h1>
-          <p className="intro">
-            Earth &amp; Tide Art is getting a new home. While we finish creating
-            the new website, you can continue browsing and shopping on my
-            previous site Blue Door Art Gallery.
-          </p>
+            <p className={styles.heroDescription}>
+              Discover a world of wildlife, wonder, and connection through
+              original artwork.
+            </p>
 
-          <a
-            className="button"
-            href={OLD_SITE_URL}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Visit Blue Door Art Gallery
-            <span aria-hidden="true">→</span>
-          </a>
+            <div className={styles.heroActions}>
+              <Link href="/gallery" className="button">
+                Explore the Gallery
+                <span aria-hidden="true">→</span>
+              </Link>
 
-          <p className="comingSoonText">
-            New Earth &amp; Tide Art website coming soon.
-          </p>
+              <Link href="/about" className="button button-secondary">
+                Meet the Artist
+              </Link>
+            </div>
+          </div>
+
+          <figure className={styles.heroArtwork}>
+            <img
+              src={getPaintingImageUrl("blueHeiron.jpg")}
+              alt="Great Blue Heron by Earth & Tide Art"
+              fetchPriority="high"
+            />
+
+            <figcaption>Great Blue Heron · 2025</figcaption>
+          </figure>
         </div>
       </section>
-    </main>
+
+      <section className="section section-alt">
+        <div className="container">
+          <div className="section-heading text-center">
+            <p className="eyebrow">Discover the collection</p>
+
+            <h2>A glimpse into my world.</h2>
+
+            <p>Explore some of my recent artwork.</p>
+          </div>
+
+          <ArtworkGallery limit={3} />
+
+          <div className={styles.sectionAction}>
+            <Link href="/gallery" className="button button-secondary">
+              View the Full Gallery
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className={styles.artistIntro}>
+            <p className="eyebrow">Behind the canvas</p>
+
+            <h2>Meet the artist.</h2>
+
+            <p>
+              Every painting has a story. Discover the inspiration and the
+              person behind Earth &amp; Tide Art.
+            </p>
+
+            <Link href="/about" className="button">
+              Get to Know Megan
+            </Link>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }
