@@ -15,7 +15,11 @@ export default function GalleryPage() {
 
           <h1>Gallery</h1>
 
-          <p>An exploration of nature, wildlife, and the world around us.</p>
+          <p>
+            A collection of artwork celebrating the beauty of our planet, the
+            creatures that inhabit it, and the connections we share with the
+            natural world.
+          </p>
         </header>
 
         <ArtworkGallery />

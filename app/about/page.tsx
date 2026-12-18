@@ -6,13 +6,15 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "About the Artist",
   description:
-    "Meet Megan, the artist behind Earth & Tide Art, and explore the inspiration, creativity, and connection to nature behind her artwork.",
+    "Meet Megan Stueber, the San Diego artist behind Earth & Tide Art. Discover her passion for nature, wildlife, conservation, and creating art with purpose.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "Meet Megan | Earth & Tide Art",
-    description: "Discover the artist and inspiration behind Earth & Tide Art.",
+    description:
+      "Inspired by nature. Created with purpose. Discover the artist and mission behind Earth & Tide Art.",
+    url: "/about",
     images: [
       {
         url: "/images/artist/MegBeeTable.jpg",
@@ -39,7 +41,8 @@ export default function AboutPage() {
           </h1>
 
           <p className={styles.subtitle}>
-            A little about me, my creativity, and the world that inspires me.
+            A little about me, the world that inspires me, and why I create art
+            with purpose.
           </p>
 
           <div className={styles.divider} aria-hidden="true" />
@@ -73,14 +76,21 @@ export default function AboutPage() {
             </p>
 
             <p>
-              Through my artwork, I explore the beauty of the natural world,
-              from the creatures that inhabit our oceans to the wildlife,
-              colors, and details found all around us.
+              I&apos;m an artist based in San Diego, California, with a passion
+              for the natural world and the incredible creatures that call it
+              home.
             </p>
 
             <p>
-              I hope my paintings encourage you to slow down, look a little
-              closer, and discover something beautiful in the world we share.
+              For me, painting is more than an expression of creativity.
+              It&apos;s a way to celebrate the beauty of our planet, share its
+              stories, and encourage others to see the world a little
+              differently.
+            </p>
+
+            <p>
+              I hope my artwork brings you joy, sparks your curiosity, and
+              inspires a deeper connection with the world we share.
             </p>
 
             <p className={styles.signature}>Megan</p>
@@ -88,7 +98,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Creative journey */}
+      {/* Art with a purpose */}
 
       <section className={`${styles.storySection} section-alt`}>
         <div className={`container ${styles.split} ${styles.reverse}`}>
@@ -104,31 +114,38 @@ export default function AboutPage() {
           </figure>
 
           <div className={styles.storyContent}>
-            <p className="eyebrow">My Story</p>
+            <p className="eyebrow">My Mission</p>
 
-            <h2>The creative journey.</h2>
+            <h2>Art with a purpose.</h2>
 
             <p>
-              Art offers a way to explore the world through a different
-              perspective. A painting can capture more than what something looks
-              like; it can also express how it makes us feel.
+              I believe art can do more than decorate a space. It can make us
+              feel something, start a conversation, and encourage us to look
+              more closely at the world around us.
             </p>
 
             <p>
-              My collection brings together familiar elements of nature with
-              imagination, symbolism, and color. Each piece is an opportunity to
-              explore something different.
+              Our planet is filled with extraordinary life, from the creatures
+              beneath our oceans to the wildlife that inhabits our forests and
+              landscapes. Yet so much of that beauty is vulnerable to the
+              changes taking place around us.
             </p>
 
             <p>
-              Earth &amp; Tide Art is a home for that creativity and a place to
-              share it with others.
+              I create art to raise awareness of these challenges while
+              celebrating what makes our natural world so remarkable.
+            </p>
+
+            <p>
+              My hope is that the connection we feel through art can inspire us
+              to care a little more deeply about protecting our planet and the
+              life it sustains.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Inspiration */}
+      {/* Finding inspiration */}
 
       <section className={styles.storySection}>
         <div className={`container ${styles.split}`}>
@@ -149,19 +166,26 @@ export default function AboutPage() {
             <h2>A world worth exploring.</h2>
 
             <p>
-              There is so much beauty in the world, from the familiar sights of
-              everyday life to the unexpected discoveries we make when exploring
-              somewhere new.
+              Inspiration can be found almost anywhere. From exploring somewhere
+              new to spending time by the ocean or simply noticing the little
+              things in everyday life, there is always something waiting to be
+              discovered.
             </p>
 
             <p>
-              The ocean, wildlife, changing landscapes, and the remarkable
-              diversity of nature offer endless possibilities for artistic
-              expression.
+              Nature is filled with extraordinary colors, patterns, textures,
+              and stories. Some are immediately visible, while others remain
+              hidden beneath the surface.
             </p>
 
             <p>
-              Sometimes the most interesting things are the ones we might
+              Through color, imagination, and storytelling, I bring elements of
+              the natural world together in ways that invite curiosity and
+              encourage a different perspective.
+            </p>
+
+            <p>
+              Sometimes the most remarkable things are the ones we might
               otherwise overlook. Art gives us a reason to notice them.
             </p>
           </div>
@@ -186,11 +210,23 @@ export default function AboutPage() {
 
             <h2>Everything is connected.</h2>
 
-            <p>Earth and tide. Land and sea. Nature and imagination.</p>
+            <p>Earth and tide. Land and sea. Creativity and conservation.</p>
 
             <p>
-              Earth &amp; Tide Art celebrates the connections between the living
-              world, our surroundings, and the creativity they inspire.
+              Earth &amp; Tide Art represents the connection between humanity
+              and nature, and the role creativity can play in bringing us closer
+              to the world around us.
+            </p>
+
+            <p>
+              The health of our oceans, the diversity of our wildlife, and the
+              beauty of our landscapes are all part of a shared story.
+            </p>
+
+            <p>
+              Through my artwork, I hope to celebrate those connections, raise
+              awareness, and remind us that this extraordinary planet is worth
+              protecting.
             </p>
           </div>
         </div>
@@ -203,12 +239,20 @@ export default function AboutPage() {
           <div className={styles.closingInner}>
             <p className="eyebrow">From My World to Yours</p>
 
-            <h2>Explore my world through art.</h2>
+            <h2>
+              Inspired by nature.
+              <br />
+              Created with purpose.
+            </h2>
 
             <p>
-              Thank you for taking the time to get to know me. I invite you to
-              explore my paintings, discover your favorites, and find something
-              that speaks to you.
+              Thank you for taking the time to get to know me and the meaning
+              behind my artwork.
+            </p>
+
+            <p>
+              I invite you to explore my collection, discover the stories behind
+              the paintings, and find something that speaks to you.
             </p>
 
             <div className={styles.actions}>

@@ -9,16 +9,17 @@ export default function Home() {
       <section className={styles.hero}>
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroContent}>
-            <p className="eyebrow">Inspired by the natural world</p>
+            <p className="eyebrow">Art for a world worth protecting</p>
 
             <h1>
-              Where nature meets
-              <em> imagination.</em>
+              Inspired by nature.
+              <em> Created with purpose.</em>
             </h1>
 
             <p className={styles.heroDescription}>
-              Discover a world of wildlife, wonder, and connection through
-              original artwork.
+              Through vibrant colors and meaningful storytelling, my artwork
+              celebrates the beauty of our planet, raises awareness of its
+              challenges, and invites us to protect the world we share.
             </p>
 
             <div className={styles.heroActions}>
@@ -35,12 +36,15 @@ export default function Home() {
 
           <figure className={styles.heroArtwork}>
             <img
-              src={getPaintingImageUrl("blueHeiron.jpg")}
-              alt="Great Blue Heron by Earth & Tide Art"
+              src={getPaintingImageUrl("TheBleaching.jpg")}
+              alt="The Bleaching, a colorful sea turtle
+    swimming above bleached coral."
               fetchPriority="high"
             />
 
-            <figcaption>Great Blue Heron · 2025</figcaption>
+            <figcaption>
+              The Bleaching · Acrylic · 24 × 24 inches · 2024
+            </figcaption>
           </figure>
         </div>
       </section>
@@ -50,9 +54,12 @@ export default function Home() {
           <div className="section-heading text-center">
             <p className="eyebrow">Discover the collection</p>
 
-            <h2>A glimpse into my world.</h2>
+            <h2>A world worth protecting.</h2>
 
-            <p>Explore some of my recent artwork.</p>
+            <p>
+              Explore a collection of artwork celebrating the beauty, diversity,
+              and vulnerability of our natural world.
+            </p>
           </div>
 
           <ArtworkGallery limit={3} />
@@ -70,11 +77,13 @@ export default function Home() {
           <div className={styles.artistIntro}>
             <p className="eyebrow">Behind the canvas</p>
 
-            <h2>Meet the artist.</h2>
+            <h2>More than a painting.</h2>
 
             <p>
-              Every painting has a story. Discover the inspiration and the
-              person behind Earth &amp; Tide Art.
+              Every painting has a story and every story has the potential to
+              inspire change. Meet Megan, the artist behind Earth &amp; Tide
+              Art, and discover how her passion for nature and conservation
+              shapes her creative journey.
             </p>
 
             <Link href="/about" className="button">
